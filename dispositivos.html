@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIMPIATRON - Dispositivos IoT</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1>LIMPIATRON</h1>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Inicio</a>
+                </li>
+                <li class="nav-item">
+                    <a href="dashboard.html" class="nav-link">Dashboard</a>
+                </li>
+                <li class="nav-item active">
+                    <a href="dispositivos.html" class="nav-link">Dispositivos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link login-btn">Cerrar Sesión</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="devices">
+        <div class="devices-header">
+            <h2>Gestión de Dispositivos IoT</h2>
+            <button class="btn primary">Agregar Dispositivo</button>
+        </div>
+
+        <div class="devices-grid">
+            <div class="device-card online">
+                <div class="device-header">
+                    <h3>Aspiradora Inteligente #001</h3>
+                    <span class="status-indicator online"></span>
+                </div>
+                <div class="device-info">
+                    <p><strong>Ubicación:</strong> Oficina Principal</p>
+                    <p><strong>Última actividad:</strong> Hace 15 minutos</p>
+                    <p><strong>Batería:</strong> 78%</p>
+                </div>
+                <div class="device-actions">
+                    <button class="btn small">Detalles</button>
+                    <button class="btn small secondary">Configurar</button>
+                </div>
+            </div>
+
+            <div class="device-card online">
+                <div class="device-header">
+                    <h3>Dispensador de Productos #002</h3>
+                    <span class="status-indicator online"></span>
+                </div>
+                <div class="device-info">
+                    <p><strong>Ubicación:</strong> Baños Piso 2</p>
+                    <p><strong>Última actividad:</strong> Hace 5 minutos</p>
+                    <p><strong>Nivel:</strong> 45%</p>
+                </div>
+                <div class="device-actions">
+                    <button class="btn small">Detalles</button>
+                    <button class="btn small secondary">Configurar</button>
+                </div>
+            </div>
+
+            <div class="device-card offline">
+                <div class="device-header">
+                    <h3>Sensor de Ocupación #003</h3>
+                    <span class="status-indicator offline"></span>
+                </div>
+                <div class="device-info">
+                    <p><strong>Ubicación:</strong> Sala de Reuniones B</p>
+                    <p><strong>Última actividad:</strong> Hace 2 horas</p>
+                    <p><strong>Estado:</strong> Sin conexión</p>
+                </div>
+                <div class="device-actions">
+                    <button class="btn small">Detalles</button>
+                    <button class="btn small secondary">Reconectar</button>
+                </div>
+            </div>
+
+            <div class="device-card maintenance">
+                <div class="device-header">
+                    <h3>Purificador de Aire #004</h3>
+                    <span class="status-indicator maintenance"></span>
+                </div>
+                <div class="device-info">
+                    <p><strong>Ubicación:</strong> Recepción</p>
+                    <p><strong>Última actividad:</strong> En mantenimiento</p>
+                    <p><strong>Filtro:</strong> Necesita cambio</p>
+                </div>
+                <div class="device-actions">
+                    <button class="btn small">Detalles</button>
+                    <button class="btn small secondary">Programar Mantenimiento</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="device-controls">
+            <h3>Control Centralizado</h3>
+            <div class="control-panel">
+                <div class="control-group">
+                    <label for="global-schedule">Programación Global:</label>
+                    <select id="global-schedule">
+                        <option value="normal">Horario Normal</option>
+                        <option value="reduced">Horario Reducido</option>
+                        <option value="intensive">Limpieza Intensiva</option>
+                    </select>
+                </div>
+                <div class="control-group">
+                    <label for="energy-saving">Modo Ahorro de Energía:</label>
+                    <input type="checkbox" id="energy-saving" checked>
+                </div>
+                <button class="btn primary">Aplicar Configuración</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>LIMPIATRON &copy; 2023 - Plataforma de Gestión de Servicios de Limpieza</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

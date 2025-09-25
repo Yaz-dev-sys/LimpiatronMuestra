@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIMPIATRON - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h1>LIMPIATRON</h1>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Inicio</a>
+                </li>
+                <li class="nav-item active">
+                    <a href="dashboard.html" class="nav-link">Dashboard</a>
+                </li>
+                <li class="nav-item">
+                    <a href="dispositivos.html" class="nav-link">Dispositivos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link login-btn">Cerrar Sesión</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="dashboard">
+        <div class="dashboard-header">
+            <h2>Panel de Control</h2>
+            <div class="date-filter">
+                <select id="timeRange">
+                    <option value="today">Hoy</option>
+                    <option value="week">Esta Semana</option>
+                    <option value="month">Este Mes</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>Tareas Completadas</h3>
+                <div class="stat-value">87%</div>
+                <div class="stat-progress">
+                    <div class="progress-bar" style="width: 87%"></div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <h3>Dispositivos Activos</h3>
+                <div class="stat-value">24/30</div>
+                <div class="stat-progress">
+                    <div class="progress-bar" style="width: 80%"></div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <h3>Ahorro de Costos</h3>
+                <div class="stat-value">25%</div>
+                <div class="stat-progress">
+                    <div class="progress-bar" style="width: 25%"></div>
+                </div>
+            </div>
+            <div class="stat-card">
+                <h3>Tiempo Optimizado</h3>
+                <div class="stat-value">15h</div>
+                <div class="stat-progress">
+                    <div class="progress-bar" style="width: 62%"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="dashboard-content">
+            <div class="tasks-section">
+                <h3>Tareas Recientes</h3>
+                <div class="tasks-list">
+                    <div class="task-item completed">
+                        <div class="task-info">
+                            <h4>Limpieza Oficina A</h4>
+                            <p>Completada hace 2 horas</p>
+                        </div>
+                        <div class="task-status">Completada</div>
+                    </div>
+                    <div class="task-item in-progress">
+                        <div class="task-info">
+                            <h4>Limpieza Área Común</h4>
+                            <p>En progreso - 70% completado</p>
+                        </div>
+                        <div class="task-status">En Progreso</div>
+                    </div>
+                    <div class="task-item pending">
+                        <div class="task-info">
+                            <h4>Limpieza Baños Piso 3</h4>
+                            <p>Programada para las 15:00</p>
+                        </div>
+                        <div class="task-status">Pendiente</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chart-section">
+                <h3>Eficiencia por Zona</h3>
+                <div class="chart-container">
+                    <div class="chart-placeholder">Gráfico de Eficiencia</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>LIMPIATRON &copy; 2023 - Plataforma de Gestión de Servicios de Limpieza</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
